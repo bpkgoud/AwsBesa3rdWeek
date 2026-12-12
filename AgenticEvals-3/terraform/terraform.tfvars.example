@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and adjust as needed. Every value below is also a
+# workable default — this file exists to make the two knobs you'll actually
+# touch during the workshop obvious.
+
+region       = "us-west-2"
+cluster_name = "genai-agents-workshop"
+
+# Flip this on once you reach modules/20-self-managed/200-strands-agents,
+# which needs an Inferentia2 node to serve qwen2-5-3b-neuron via vLLM. Leave
+# it false before then to avoid paying for an idle inf2 instance.
+enable_neuron_node_group = false
